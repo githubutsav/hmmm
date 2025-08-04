@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-item" id="admin">
+                <i class="bx bx-user icon"></i>
+                <span>ADMIN</span>
+            </div>
+            <div class="sidebar-item" id="back">
+                <i class="bx bx-arrow-back icon"></i>
+                <span>BACK</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Class Name</th>
+                        <th>Total Number of Students</th>
+                        <th>Total Present</th>
+                        <th>Total Absent</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CSE-12</td>
+                        <td>20</td>
+                        <td>14</td>
+                        <td>6</td>
+                        <td><button class="open-btn" data-page="next-page-1.html">Open</button></td>
+                    </tr>
+                    <tr>
+                        <td>AIML-13</td>
+                        <td>20</td>
+                        <td>16</td>
+                        <td>4</td>
+                        <td><button class="open-btn" data-page="next-page-2.html">Open</button></td>
+                    </tr>
+                    <tr>
+                        <td>CSE-24</td>
+                        <td>20</td>
+                        <td>12</td>
+                        <td>8</td>
+                        <td><button class="open-btn" data-page="next-page-3.html">Open</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
